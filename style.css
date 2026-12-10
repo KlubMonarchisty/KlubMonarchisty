@@ -164,12 +164,10 @@ aside {
 .gallery-grid figure img {
     float: none;
     width: 100%;
-    aspect-ratio: 3 / 4;
     height: 260px;
     max-height: 260px;
-    object-fit: contain;
-    object-position: top center;
-    background: #f2f0e9;
+    object-fit: cover;
+    object-position: center 20%;
     margin: 0 0 8px 0;
     border: 1px solid #ccc;
 }
@@ -192,5 +190,9 @@ aside {
     .gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px 12px;
+    }
+
+    .gallery-grid figure img {
+        object-position: center;
     }
 }
