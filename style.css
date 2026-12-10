@@ -127,3 +127,68 @@ aside {
         margin: 0 0 20px 0;
     }
 }
+
+/* Galeria sław */
+.gallery-container main {
+    flex: 100%;
+}
+
+.gallery-container aside {
+    display: none;
+}
+
+.gallery-main article {
+    width: 100%;
+}
+
+.gallery-intro {
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 16px;
+}
+
+.gallery-grid figure {
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.gallery-grid figure > a {
+    display: block;
+}
+
+.gallery-grid figure img {
+    float: none;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    max-height: 260px;
+    object-fit: cover;
+    margin: 0 0 8px 0;
+    border: 1px solid #ccc;
+}
+
+.gallery-grid figcaption {
+    line-height: 1.35;
+}
+
+.gallery-grid figcaption a {
+    color: #8B0000;
+    text-decoration: none;
+}
+
+.gallery-grid figcaption a:hover {
+    text-decoration: underline;
+    color: #b30000;
+}
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+}
